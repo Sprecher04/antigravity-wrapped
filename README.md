@@ -18,13 +18,13 @@ Reads your local conversation transcripts in `~/.gemini/antigravity/brain`, prin
 
 ### macOS / Linux
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/antigravity-wrapped ~/.gemini/config/skills/antigravity-wrapped
+git clone https://github.com/Sprecher04/antigravity-wrapped ~/.gemini/config/skills/antigravity-wrapped
 python3 ~/.gemini/config/skills/antigravity-wrapped/scripts/wrapped.py
 ```
 
 ### Windows (PowerShell)
 ```powershell
-git clone https://github.com/<YOUR-USERNAME>/antigravity-wrapped "$env:USERPROFILE\.gemini\config\skills\antigravity-wrapped"
+git clone https://github.com/Sprecher04/antigravity-wrapped "$env:USERPROFILE\.gemini\config\skills\antigravity-wrapped"
 python "$env:USERPROFILE\.gemini\config\skills\antigravity-wrapped\scripts\wrapped.py"
 ```
 
